@@ -3,8 +3,10 @@ import reactLogo from './assets/react.svg'
 import viteLogo from './assets/vite.svg'
 import heroImg from './assets/hero.png'
 import './App.css'
-import { Counter } from '../components/01.counter/Counter'
-import Props from '../components/02props/Props'
+import { Counter } from './components/01.counter/Counter'
+import Props from './components/02props/Props'
+import Passw from './components/03password-generator/Passw'
+import CurrencyConverter from './components/currencyConverter/CurrencyConverter'
 
 function App() {
   const [count, setCount] = useState(0)
@@ -15,8 +17,10 @@ function App() {
  {/* <div className='text-9xl'>hiiiiiiiii</div> */}
 
     {/* <Counter/> */}
-    <Props/>
-
+    {/* <Props/> */}
+      {/* <Passw/> */}
+      {/* <CurrencyConverter/> */}
+      
    </>
   )
 }
