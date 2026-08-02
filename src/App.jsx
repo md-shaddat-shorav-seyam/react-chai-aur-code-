@@ -7,6 +7,11 @@ import { Counter } from './components/01.counter/Counter'
 import Props from './components/02props/Props'
 import Passw from './components/03password-generator/Passw'
 import CurrencyConverter from './components/currencyConverter/CurrencyConverter'
+import Context from './components/05context-api/Context'
+import Note from './components/note/Note'
+
+
+
 
 function App() {
   const [count, setCount] = useState(0)
@@ -20,7 +25,9 @@ function App() {
     {/* <Props/> */}
       {/* <Passw/> */}
       {/* <CurrencyConverter/> */}
-      
+        {/* <Context/> */}
+{/* <Note/>    */}
+        
    </>
   )
 }
